@@ -139,7 +139,7 @@ alembic upgrade head
 ### Start the server
 
 ```bash
-uvicorn app.main:app --reload
+uvicorn app.main:client --reload
 ```
 
 The API will be available at:
